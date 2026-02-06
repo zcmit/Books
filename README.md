@@ -24,6 +24,10 @@
 > 
 > 所有书籍仅供研究学习使用，请在下载后24小时内删除，请勿用于商业目的，请支持正版。
 
+## Documentation
+
+- [ODesign Input Documentation](./ODesign-Input.md) - Understanding inputs for Object-Oriented Design
+
 ## Book list
 
 中文名  |  英文名  |  作者 
